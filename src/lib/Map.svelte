@@ -61,7 +61,7 @@
 			el.setAttribute("role", "button");
 			el.setAttribute("tabindex", "0");
 			const icon = document.createElement("img");
-			icon.src = "/marker.svg";
+			icon.src = `${import.meta.env.BASE_URL}marker.svg`;
 			icon.alt = "";
 			icon.draggable = false;
 			el.append(icon);
@@ -120,7 +120,7 @@
 
 		map.on("load", async () => {
 			try {
-				const res = await fetch("./locations.geojson");
+				const res = await fetch(`${import.meta.env.BASE_URL}locations.geojson`);
 				const data = await res.json();
 				addMarkers(data);
 			} catch (err) {
