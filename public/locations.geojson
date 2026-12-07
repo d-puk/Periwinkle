@@ -1,0 +1,533 @@
+{
+    "type" : "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [77.615599, 13.071054]
+            },
+            "properties": {
+                "id": "01",
+                "date": "May 2019",
+                "title": "Nights",
+                "description": "I’m heading to my first internship. The team I’m working with is lovely, and they’re putting me on to Frank Ocean, their ‘Lord & Saviour’. I hadn’t taken to him yet, but then he sang ‘Ooh nani nani’ as I was driving down Jakkur this evening. My new friends have gained a fellow convert.",
+                "spotify_embed": "https://open.spotify.com/embed/track/7eqoqGkKwgOaWNNHx90uEZ?utm_source=generator&si=055ce190579d4887",
+                "image": "./images/Nights.JPG",
+                "image_alt": null
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [77.662019, 13.016043]
+            },
+            "properties": {
+                "id": "02",
+                "date": "June 2019",
+                "title": "Heaven Ain't Hard 2 Find",
+                "description": "You would think that you know a song, and really know it, when you can rap it word for word while you clean your room. You would think you’re all about that lyrical quotient. You would think you’re a poet who knows it. That is, until you try to impress a friend by singing along to it. While turning a corner on the Outer Ring Road and trying to keep away from that wild Porter truck. Now you hope they had selective deafness. ",
+                "spotify_embed":"https://open.spotify.com/embed/track/2O5j27YkttbDS68wVuBjyy?utm_source=generator&si=ffe5d48e050b4ac0",
+                "image": null,
+                "image_alt": null 
+            }
+        }, 
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [77.620389, 12.998639]
+            },
+            "properties": {
+                "id": "03",
+                "date": "June 2019",
+                "title": "FOMO",
+                "description": "Another year, another internship. Bangalore feels like a paradox. The commute times don’t make sense. Distance tends to be measured in minutes and not meters. I really wished the city was more planned. But for now, I just hope to meet my friends before they go to bed. ",
+                "spotify_embed": "https://open.spotify.com/embed/track/02zYabT1FTwMy8byKpd40O?utm_source=generator&si=79fd5eecc2da4bf1",
+                "image": null,
+                "image_alt": null 
+            }
+        }, 
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [77.610167, 13.042911]
+            },
+            "properties": {
+                "id": "04",
+                "date": "Jan 2020",
+                "title": "All In A Day's Work",
+                "description": "Woke up at 6:30. Got to work by 10:45. Worked until 18:30 to produce… a handful of sketches, some iterations and maybe half an idea for our project? No one really tells you that thinking about your work also counts as work. It doesn’t stop me from singing about a mythical, year-long grindset.",
+                "spotify_embed": "https://open.spotify.com/embed/track/53RG6rDqEvGDsZ0Ijr3ur1?utm_source=generator&si=cb70df30ea7d4d4c",
+                "image": null,
+                "image_alt": null 
+            }
+        }, 
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [77.614344, 13.041693]
+            },
+            "properties": {
+                "id": "05",
+                "date": "Jan 2020",
+                "title": "Evening Star",
+                "description": "No cohesive thoughts this evening. Uncertain days ahead. Political unrest. Murmurs about some virus. Information overload. Future shock. Impostor syndrome saying ‘wyd’. Will this flyover ever be fixed? Nice lake view. ",
+                "spotify_embed": "https://open.spotify.com/embed/track/0EbR69wEU7IuV3loOUxLOx?utm_source=generator&si=c6f338415ca84b72",
+                "image": "./images/Evening.JPG",
+                "image_alt": null 
+            }
+        }, 
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [77.633132, 13.027688]
+            },
+            "properties": {
+                "id": "06",
+                "date": "Feb 2020",
+                "title": "Bam",
+                "description": "One month in and 2020 is demanding a gajmillion extra braincells. Just like this lawless turning under the Hennur bridge. I saw a lazy traffic cop smack a moving rider on the back of his head for not wearing a helmet. He didn’t even slow the vehicle down. Surgical. Anyway, nothing like a healthy dose of HOV’s braggadocio to boost you before a day of noble pixel pushing.",
+                "spotify_embed": "https://open.spotify.com/embed/track/6Iuh3vNjpWhSeHM3RZgzQL?utm_source=generator&si=2d95e6707e644197",
+                "image": null,
+                "image_alt": null 
+            }
+        }, 
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [77.592442, 13.077208]
+            },
+            "properties": {
+                "id": "07",
+                "date": "Oct 2022",
+                "title": "Todo o mundo e ninguem",
+                "description": "Took a trip to Mumbai, Goa and then Ooty all in a short while. I love the feeling of displacement that comes with travelling, the one that makes you feel like a speck. I was plenty thankful for the trip to Ahmedabad earlier in the year, but this was triple the humble juice dosage. My barber decided that wasn’t enough humble, so he worked his magic. Joke’s on him, Diwali is done and I’ve got the annual display pics I needed. I feel like I’ve lived 5 years in one. I don’t know how time works but I’m glad it does. ",
+                "spotify_embed": "https://open.spotify.com/embed/track/4ZsVEjUo8etXtluOqXWfa4?utm_source=generator&si=0b8ee50de822464e",
+                "image": "./images/Todo.jpeg",
+                "image_alt": null 
+            }
+        }, 
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [77.593605, 13.057476]
+            },
+            "properties": {
+                "id": "08",
+                "date": "May 2022",
+                "title": "Imagine",
+                "description": "If you want a good morning, just cue Common. May is turning out to be an exciting month. I have been toying with the ideas of a career pivot or studying some more. I have so many more ideas that I want to plant and grow, thanks to all the inspiring communities I find on Twitter. I’m letting doubt take the backseat a little more often. ",
+                "spotify_embed": "https://open.spotify.com/embed/track/3twYhdFChj2gHF0PZzDkHV?utm_source=generator&si=dcc7af64ac534a23",
+                "image": null,
+                "image_alt": null 
+            }
+        }, 
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [77.592391, 13.048722]
+            },
+            "properties": {
+                "id": "09",
+                "date": "Aug 2021",
+                "title": "Lilac",
+                "description": "Another rainy evening is in session, this time at the Hebbal flyover. Aaron Parks delivers bliss while the drops on the windshield reduce the view to a sea of head/tail lights. At this point, I’ve gotten good at swimming in that sea. I can’t rage my way out of this city’s traffic so surrendering to it works surprisingly well. A steady cruise at 40/50 kph is enough of a win. ‘Slow is fast’, as I would read around a year later. ",
+                "spotify_embed": "https://open.spotify.com/embed/track/1jGDDbxY1FBBdi9eia6Q2y?utm_source=generator&si=6255ef89850f4586",
+                "image": "./images/Lilac.JPG",
+                "image_alt": null 
+            }
+        }, 
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [77.588374, 13.083389]
+            },
+            "properties": {
+                "id": "10",
+                "date": "Nov 2023",
+                "title": "Exit 9",
+                "description": "I’ve met most delightful bunch in this new social pool I’ve thrown myself into. I’ve also met some pretty disagreeable folk. Going back to college has felt like hitting shuffle on a playlist. It’s teaching me to stay open to all kinds of people who I haven’t met yet. And to wish the best for those who aren’t here.",
+                "spotify_embed": "https://open.spotify.com/embed/track/2JsSL8GJDBDZB46TmLBv2J?utm_source=generator&si=0cadf9cb56c046ea",
+                "image": null,
+                "image_alt": null 
+            }
+        }, 
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [77.606014, 12.958036]
+            },
+            "properties": {
+                "id": "11",
+                "date": "Aug 2021",
+                "title": "Dear Simone",
+                "description": "One dose of Covishield, a hellish second wave, three or four pints of fear and five months later… I’m stepping out for work again. I’ve switched routes and it’s showing me a part of the city I’ve been sleeping on. I notice colonial remnants and post-Independence progress around these parts. I don’t know what Jacob Banks is wailing about but this rainy evening feels true to the weather.",
+                "spotify_embed": "https://open.spotify.com/embed/track/1SaHqUS2eNW507xDzTooPq?utm_source=generator&si=dd94e4ba308c4363",
+                "image": null,
+                "image_alt": null 
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [77.601607, 12.975733]
+            },
+            "properties": {
+                "id": "12",
+                "date": "Sep 2021",
+                "title": "FEEL",
+                "description": "Kendrick says ‘FEEL’ but I’m running on ‘THINK’. This signal at Koshy’s is always crowded and I’ve to keep to the left. We’ve found a house. Next, I have to pack and furnish. I wonder how we’ll handle our chores. I hope the neighbours are nice. The workplace is a 7 minute walk away. Yea, speaking of, what do I do with all this free time I’ll get? I hope the landlord isn’t a prick. How often will I visit home? Watch that auto. Most of my friends aren’t around. Will I make new ones? Do i even want to right now? Keep left Have to watch my expenses and myRoutine I hope this isthe right move? Turn. Now. ",
+                "spotify_embed": "https://open.spotify.com/embed/track/2LTlO3NuNVN70lp2ZbVswF?utm_source=generator&si=a08f5b74f1244952",
+                "image": null,
+                "image_alt": null 
+            }
+        }, 
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [77.623118, 12.931263]
+            },
+            "properties": {
+                "id": "13",
+                "date": "Feb 2020",
+                "title": "Tokyo Drifting",
+                "description": "Driving after peak-hours really slows the city down, enough to take it in at your own pace. I see a lot more colour and people out on the streets in this part of town. I don’t see much space to drift though, and I don’t think I’d want to either. Drift, that is. Some more space while driving would be great. ",
+                "spotify_embed": "https://open.spotify.com/embed/track/3AHqaOkEFKZ6zEHdiplIv7?utm_source=generator&si=60341b6a16d1454d",
+                "image": null,
+                "image_alt": null 
+            }
+        }, 
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [77.612388, 12.934472]
+            },
+            "properties": {
+                "id": "14",
+                "date": "Jul 2022",
+                "title": "Rare",
+                "description": "I’m veering into Koramangala, when I catch myself thinking of it as ‘my neighbourhood’. I wonder if I should avoid such language, but I'm learning to let me be. It feels radical and romantic and it is. The beat on this track just let me have it. I’m learning and reconnecting, scared and sorry, but also not, and grateful for everything. I’m letting me have it and I love it. ",
+                "spotify_embed": "https://open.spotify.com/embed/track/465eCPwUAz2qz7IdQaxUui?utm_source=generator&si=e6cf941491704bf3",
+                "image": null,
+                "image_alt": null 
+            }
+        }, 
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [77.593539, 13.06152]
+            },
+            "properties": {
+                "id": "15",
+                "date": "Feb 2021",
+                "title": "A Sweeter Place",
+                "description": "Kid Cudi joins me again, this time with Selena. Early morning trips through North Bangalore remind me of the time discipline Mumbaikars have with their local trains. Of just being mindful of your minutes. Speaking of, what is time anymore? It’s been a year but also, it’s been a year. I can’t be bothered, and this empty highway looks great (•ᴗ•) More humming for the spirit.",
+                "spotify_embed": "https://open.spotify.com/embed/track/4bb94wZVF1cX66vQjNeJTX?utm_source=generator&si=beb118ad7049477c",
+                "image": null,
+                "image_alt": null 
+            }
+        }, 
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [77.587211, 12.98794]
+            },
+            "properties": {
+                "id": "16",
+                "date": "Dec 2021",
+                "title": "Contradiction’s Maze",
+                "description": "Moving out has been a great decision. I feel awake. I didn’t think I’d be capable of doing well for myself until I did it. On the other hand, I can spot my anxiety but I don’t know what to do with it. ‘This can’t be the same brain that…’. I’ll never get tired of spotting the ‘Follow Someone Home’ sign at the end of this road.",
+                "spotify_embed": "https://open.spotify.com/embed/track/1mmLrpxcLQVa8a75HQ6uYx?utm_source=generator&si=f41648311e9c44fd",
+                "image": "./images/Maze.jpeg",
+                "image_alt": null 
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [77.640746, 12.979066]
+            },
+            "properties": {
+                "id": "17",
+                "date": "Mar 2022",
+                "title": "Baltimore",
+                "description": "I chose to drive through Indiranagar this evening because I decided that I miss it. Toit is always crowded, but always great from what I’ve heard, which is why I’ve only managed to go there once in the 10 years I’ve been here. Funny how the most popular places also tended to be the most invisible. I need a tourist’s eye to find these things again. Nina Simone sings of a dying city, but right now I can’t relate.",
+                "spotify_embed": "https://open.spotify.com/embed/track/39CyGKIFqMzSuynOR8uilD?utm_source=generator&si=b3b1bc368d024742",
+                "image": null,
+                "image_alt": null 
+            }
+        },   
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [77.648679, 12.988796]
+            },
+            "properties": {
+                "id": "18",
+                "date": "Jan 2021",
+                "title": "Solo Dolo, Pt. III",
+                "description": "A turbulent year later, I’m on the way to my first job. I’m excited. The new team is great. The workplace is in Koramangala but I don’t mind. I’m taking an unusually longer route (WHY?!) but Kid Cudi’s new album is a sweet, ethereal hum-along, especially at night. If I had to karaoke - if I really had to, say, at gunpoint - maybe humming is as close to singing as I’ll get.",
+                "spotify_embed": "https://open.spotify.com/embed/track/27oVCAziETRbNuo5A8LNpg?utm_source=generator&si=7bc805728a684682",
+                "image": null,
+                "image_alt": null 
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [77.5886, 12.984581]
+            },
+            "properties": {
+                "id": "19",
+                "date": "Dec 2021",
+                "title": "What It Is",
+                "description": "I’ve stopped driving but I take the car out sometimes when I’m back home visiting my folks. My roommate is out of town and I was dropping by the house to water the dying plants. I’m waiting at this signal for an aeon. Despite being eventful, the last two years don’t look very different, because my thoughts didn’t feel so either. I’ll call it limbo and it feels draining. New Year’s Resolution - Build a better relationship with Change.",
+                "spotify_embed": "https://open.spotify.com/embed/track/0w3A7y2EJ8awXWMUtftue5?utm_source=generator&si=7ced636ef6764b18",
+                "image": null,
+                "image_alt": null 
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [77.544883, 13.069642]
+            },
+            "properties": {
+                "id": "20",
+                "date": "Dec 2021",
+                "title": "Laugh It Off",
+                "description": "I’m driving daily again, this time to get to college. I’ve enrolled in a master’s program at NID. I want to be a student again, but that means giving up one familiar world for another, even if it’s in the same city. Post Malone’s crooning is as free as this road. It’s also as bittersweet as this liminality I’ve been feeling.",
+                "spotify_embed": "https://open.spotify.com/embed/track/26EjM7ZMAnWOKPAuKNOX24?utm_source=generator&si=0f12c99c09e142b8",
+                "image": null,
+                "image_alt": null 
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [77.602361, 12.979333]
+            },
+            "properties": {
+                "id": "21",
+                "date": "Aug 2021",
+                "title": "Shook",
+                "description": "Cubbon Park and Chinnaswamy Stadium have become frequent sights now. An ancient building, which now houses an army canteen, stares at me while I wait at the signal. I learned that it’s a 110 years old and it used to be a cinema hall too. I can’t fathom how we’re still standing after the last few months. Or how we make up our minds to get up and get going. I don’t know if the people around have processed things. I don’t know if I have. ",
+                "spotify_embed": "https://open.spotify.com/embed/track/4gnk6cEdxxuUt2MSmhHmf8?utm_source=generator&si=491fbaa672a94b3d",
+                "image": "./images/Shook.JPG",
+                "image_alt": null 
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [77.637492, 12.941939]
+            },
+            "properties": {
+                "id": "22",
+                "date": "Feb 2020",
+                "title": "Vienna",
+                "description": "At 10:30 PM, this stretch between Koramangala and Domlur feels like a cozy blanket. You get to glide comfortably between forested defence land, catching a break from the street lights and break-clutching. The fatigue of trying to be everywhere all the time is setting in. But Billy Joel has the right words and gave me a lift.",
+                "spotify_embed": "https://open.spotify.com/embed/track/4U45aEWtQhrm8A5mxPaFZ7?utm_source=generator&si=b444c24769b14c30",
+                "image": "./images/Vienna.JPG",
+                "image_alt": null 
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [77.593251, 13.057415]
+            },
+            "properties": {
+                "id": "23",
+                "date": "Mar 2020",
+                "title": "Blinding Lights",
+                "description": "This is the first and last time I’ll play this song while driving. A long, snaking, empty highway lay in front of me, beneath the flyover to the airport. The light turned green and Abel started howling. I got a little carried away and went a little over 60. I was violently honked at by a couple that got spooked, and I immediately felt so red. I’m so sorry. ",
+                "spotify_embed": "https://open.spotify.com/embed/track/0VjIjW4GlUZAMYd2vXMi3b?utm_source=generator&si=400f8fe0e3564725",
+                "image": "./images/Blinding.JPG",
+                "image_alt": null 
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [77.59569, 12.983295]
+            },
+            "properties": {
+                "id": "24",
+                "date": "Sep 2021",
+                "title": "Be",
+                "description": "I made a new playlist for songs that make me sit straight, breathe easy and bob my head. Common features first, with a hypnotic bassline. It’s the perfect good morning track. Green and gold leaves cover the sky over Infantry Road. Moving into the city means that I’d stop driving for a bit, which is a welcome change. It also means I’d miss the solitude inside a car and the headspace it allows.",
+                "spotify_embed": "https://open.spotify.com/embed/track/11aFVmFy8903RwDx4ohQiq?utm_source=generator",
+                "image": "./images/Be.JPG",
+                "image_alt": null 
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [77.599166, 12.976782]
+            },
+            "properties": {
+                "id": "25",
+                "date": "Apr 2022",
+                "title": "Legacy",
+                "description": "I’ve turned this corner many times but this is the first time I spotted the Victoria Statue. It’s usually hard to spot in the evening, with all the trees, which is when I usually come this way. I’m also revisiting this album and there’s plenty to pay closer attention to. Now that the active living experiment is a success, the Adulthood Lexicon is wide open and it keeps growing. I’m thinking of adding Therapy to it.",
+                "spotify_embed": "https://open.spotify.com/embed/track/3p2O5DDqlWdaR1l4wsHn9R?utm_source=generator&si=0805178942a44fe6",
+                "image": "./images/Legacy.jpeg",
+                "image_alt": null 
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [77.606472, 12.967295]
+            },
+            "properties": {
+                "id": "26",
+                "date": "Sep 2021",
+                "title": "Slow Dancing in a Burning Room",
+                "description": "Driving cross-city is exhausting and unsustainable. I’m thinking about shifting to Koramangala and it makes complete sense. But house hunting is a dice roll in this city. People take workshops and webinars on it ffs so clearly there must be a science to it? I don’t know what this change would look like, so I guess I’ll have to meet it to find out. John Mayer’s doomism sounds very good right now.",
+                "spotify_embed": "https://open.spotify.com/embed/track/2jdAk8ATWIL3dwT47XpRfu?utm_source=generator&si=67235c97b03e49ea",
+                "image": null,
+                "image_alt": null 
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [77.665491, 12.919873]
+            },
+            "properties": {
+                "id": "27",
+                "date": "Nov 2025",
+                "title": "Let Go",
+                "description": "Start over. As many times as you need to.",
+                "spotify_embed": "https://open.spotify.com/embed/track/3rmdCOJfiCgkxYR5Xxt3v3?utm_source=generator&si=e0fab51e46bb455f",
+                "image": null,
+                "image_alt": null 
+            }
+        }, 
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [77.641188, 12.970283]
+            },
+            "properties": {
+                "id": "28",
+                "date": "Oct 2023",
+                "title": "Molasses",
+                "description": "When you see the Chaayos sign, on the count of three, sing the name out. Even if you’re in the middle of a cerebral discussion after watching an Anant Pathwardhan film. Sing it out like you’re greeting your girlfriend. I just met mine tonight. ",
+                "spotify_embed": "https://open.spotify.com/embed/track/6xVFfJxvDmuYqpnutxBECP?utm_source=generator&si=76f7a4a0c9564841",
+                "image": null,
+                "image_alt": null 
+            }
+        },    
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [77.663161, 13.199029]
+            },
+            "properties": {
+                "id": "29",
+                "date": "Apr 2024",
+                "title": "End of Beginning",
+                "description": "One of my oldest friends is visiting the city and she said she’d had this song stuck on repeat. We squeezed in every word we could before dropping her off at the airport. It’s easier to see your friends at the airport than in the city, if you live in the North. It’s never easy to get used to it though, but Djo has lent the perfect soundtrack. ",
+                "spotify_embed": "https://open.spotify.com/embed/track/2oAE6v92E9WUEILL0LFQAR?utm_source=generator&si=df34516c6d944d86",
+                "image": null,
+                "image_alt": null 
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [77.548905, 13.048922]
+            },
+            "properties": {
+                "id": "30",
+                "date": "Aug 2024",
+                "title": "A-Train",
+                "description": "I’m going all 12 rounds with my imposter syndrome these days. What’s the point of being competent and knowing that I am, if I don’t let it see the light of day? ",
+                "spotify_embed": "https://open.spotify.com/embed/track/1csroXHQtsRR9Vjoi2UJK2?utm_source=generator&si=80396112856848ce",
+                "image": null,
+                "image_alt": null 
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [77.561843, 13.095656]
+            },
+            "properties": {
+                "id": "31",
+                "date": "Oct 2024",
+                "title": "Mayonaka no Door / Stay With Me",
+                "description": "Days at college have turned into 12 hour shifts. I don’t notice the time going by. I’m constantly thinking about how my time as a student is limited. I’m also constantly surprised, like when I caught this lovely earworm. Someone was playing it out loud on the class TV, late in the evening. Now I have some funky nostalgia while driving back home. ",
+                "spotify_embed": "https://open.spotify.com/embed/track/4J2oDU9oacz7lJ7H8A8P8v?utm_source=generator&si=f0488aa83cac4835",
+                "image": null,
+                "image_alt": null 
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [77.546513, 13.049098]
+            },
+            "properties": {
+                "id": "32",
+                "date": "Nov 2024",
+                "title": "Wakin On A Pretty Day",
+                "description": "This program is running pretty long. Two and a half years feels like an oddly long time for a master’s program. It’s almost turning into three. I’ve hit ‘Pause’ on the life I knew for a while now, and I’m itching to press ‘Play’ again. Thankfully, the riff on this song hasn’t stopped, and I know my friends would love it if they were in the car with me.",
+                "spotify_embed": "https://open.spotify.com/embed/track/4cCoZML1dPIQxNjOwDmJGf?utm_source=generator&si=4f6a15968e294758",
+                "image": null,
+                "image_alt": null 
+            }
+        }, 
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [77.695126, 12.943160]
+            },
+            "properties": {
+                "id": "33",
+                "date": "Oct 2026",
+                "title": "How to Pray",
+                "description": "Every route I take through this city carves up a new piece of it. Every new piece is a new world and a new life. ",
+                "spotify_embed": "https://open.spotify.com/embed/track/5M8eNQ6wLYPT9D60hbcxVU?utm_source=generator&si=b35ecc2b48de4b2f",
+                "image": null,
+                "image_alt": null 
+            }
+        }                   
+    ]
+}
