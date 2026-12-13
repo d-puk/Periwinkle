@@ -104,4 +104,10 @@
 	p {
 		align-self: stretch;
 	}
+
+	@media (max-width: 767px) {
+		.side-panel {
+			width: 80%;
+		}
+	}
 </style>
